@@ -1,0 +1,227 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <meta name="theme-color" content="#080914" />
+  <meta name="description" content="A cinematic, award-style JDM car culture website concept celebrating legends, builds, night runs, and underground garage energy." />
+  <title>Midnight Kei — JDM Culture Reimagined</title>
+  <link rel="preload" href="styles.css" as="style" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <div class="noise" aria-hidden="true"></div>
+  <div class="cursor-glow" aria-hidden="true"></div>
+
+  <header class="site-header" data-header>
+    <a class="brand" href="#top" aria-label="Midnight Kei home">
+      <span class="brand-mark">京</span>
+      <span>Midnight Kei</span>
+    </a>
+    <button class="nav-toggle" data-nav-toggle aria-expanded="false" aria-label="Toggle menu">
+      <span></span><span></span>
+    </button>
+    <nav class="nav" data-nav>
+      <a href="#legends">Legends</a>
+      <a href="#garage">Garage</a>
+      <a href="#culture">Culture</a>
+      <a href="#events">Events</a>
+      <a class="nav-cta" href="#manifesto">Enter Night Run</a>
+    </nav>
+  </header>
+
+  <main id="top">
+    <section class="hero section" aria-labelledby="hero-title">
+      <div class="hero-bg" aria-hidden="true">
+        <div class="sun"></div>
+        <div class="grid"></div>
+        <div class="mountain mountain-one"></div>
+        <div class="mountain mountain-two"></div>
+        <svg class="hero-car" viewBox="0 0 1200 330" role="img" aria-label="Low JDM coupe silhouette">
+          <defs>
+            <linearGradient id="carPaint" x1="0" x2="1">
+              <stop offset="0" stop-color="#141728"/>
+              <stop offset="0.45" stop-color="#232945"/>
+              <stop offset="1" stop-color="#0e101d"/>
+            </linearGradient>
+            <linearGradient id="glass" x1="0" x2="1">
+              <stop offset="0" stop-color="#4fd8ff" stop-opacity="0.9"/>
+              <stop offset="1" stop-color="#b153ff" stop-opacity="0.75"/>
+            </linearGradient>
+            <filter id="glow"><feGaussianBlur stdDeviation="5" result="blur"/><feMerge><feMergeNode in="blur"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+          </defs>
+          <path class="car-shadow" d="M120 272 C210 238 1010 238 1100 272 C1014 322 222 323 120 272Z"/>
+          <path fill="url(#carPaint)" d="M90 217 C120 170 205 153 317 146 C407 62 537 39 674 62 C777 79 849 123 909 160 C997 165 1075 183 1127 224 C1148 241 1142 260 1112 266 L970 271 C952 215 863 213 842 272 L362 272 C342 213 253 213 232 272 L131 265 C92 260 76 241 90 217Z"/>
+          <path fill="url(#glass)" d="M377 139 C443 78 531 65 645 78 C722 87 786 121 839 158 L329 158 C342 151 357 145 377 139Z"/>
+          <path fill="#080914" opacity=".55" d="M514 80 L553 158 M665 80 L704 158 M840 158 C804 111 738 87 674 77"/>
+          <path fill="#e7f8ff" opacity=".82" filter="url(#glow)" d="M994 194 C1060 199 1101 210 1125 226 C1087 224 1037 218 979 207Z"/>
+          <path fill="#ff335f" opacity=".8" filter="url(#glow)" d="M92 220 C132 203 184 196 251 196 C202 215 153 228 98 231Z"/>
+          <circle class="wheel" cx="297" cy="270" r="72"/>
+          <circle class="wheel" cx="905" cy="270" r="72"/>
+          <circle class="rim" cx="297" cy="270" r="34"/>
+          <circle class="rim" cx="905" cy="270" r="34"/>
+          <path class="road-line" d="M26 303 H1174"/>
+        </svg>
+      </div>
+
+      <div class="hero-content reveal">
+        <p class="eyebrow"><span></span> JDM archive / Night-run editorial</p>
+        <h1 id="hero-title">Where legends leave tire marks in neon.</h1>
+        <p class="hero-copy">A premium digital garage for the cars that shaped tuner culture — GT-Rs, Supras, RX-7s, Silvias, Zs, Evos, NSXs, and the obsessive builders keeping them alive.</p>
+        <div class="hero-actions">
+          <a class="button primary" href="#legends">Explore the icons</a>
+          <a class="button ghost" href="#garage">Open the garage</a>
+        </div>
+        <div class="stat-strip" aria-label="JDM culture highlights">
+          <div><strong data-count="9000">0</strong><span>RPM redlines</span></div>
+          <div><strong data-count="276">0</strong><span>km/h tunnel dreams</span></div>
+          <div><strong data-count="4">0</strong><span>eras of legends</span></div>
+        </div>
+      </div>
+      <aside class="hero-card reveal" aria-label="Featured build card">
+        <span class="live-dot">Live build scan</span>
+        <h2>R34 Skyline GT-R</h2>
+        <p>RB26DETT. Attesa grip. Midnight purple energy. The poster car that never left the wall.</p>
+        <div class="spec-bars">
+          <label>Balance <span>94%</span><i style="--w:94%"></i></label>
+          <label>Boost <span>88%</span><i style="--w:88%"></i></label>
+          <label>Presence <span>100%</span><i style="--w:100%"></i></label>
+        </div>
+      </aside>
+    </section>
+
+    <section class="marquee" aria-label="JDM marquee">
+      <div class="marquee-track">
+        <span>Skyline</span><span>Supra</span><span>RX-7</span><span>Silvia</span><span>NSX</span><span>350Z</span><span>AE86</span><span>Lancer Evo</span>
+        <span>Skyline</span><span>Supra</span><span>RX-7</span><span>Silvia</span><span>NSX</span><span>350Z</span><span>AE86</span><span>Lancer Evo</span>
+      </div>
+    </section>
+
+    <section id="legends" class="section legends" aria-labelledby="legends-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> Hall of boost</p>
+        <h2 id="legends-title">Pick your weapon.</h2>
+        <p>Filter the underground by drivetrain philosophy, not just horsepower numbers.</p>
+      </div>
+
+      <div class="filters reveal" role="group" aria-label="Filter car cards">
+        <button class="filter active" data-filter="all">All</button>
+        <button class="filter" data-filter="turbo">Turbo</button>
+        <button class="filter" data-filter="na">Naturally aspirated</button>
+        <button class="filter" data-filter="rotary">Rotary</button>
+        <button class="filter" data-filter="rwd">RWD</button>
+      </div>
+
+      <div class="car-grid">
+        <article class="car-card reveal" data-kind="turbo rwd awd" tabindex="0">
+          <div class="card-visual skyline"></div>
+          <div class="card-content">
+            <p>Nissan</p><h3>Skyline GT-R</h3>
+            <span>RB26 / AWD / Godzilla status</span>
+          </div>
+        </article>
+        <article class="car-card reveal" data-kind="turbo rwd" tabindex="0">
+          <div class="card-visual supra"></div>
+          <div class="card-content">
+            <p>Toyota</p><h3>Supra MKIV</h3>
+            <span>2JZ / big single / highway myth</span>
+          </div>
+        </article>
+        <article class="car-card reveal" data-kind="rotary turbo rwd" tabindex="0">
+          <div class="card-visual rx7"></div>
+          <div class="card-content">
+            <p>Mazda</p><h3>RX-7 FD</h3>
+            <span>13B / featherweight / flame language</span>
+          </div>
+        </article>
+        <article class="car-card reveal" data-kind="turbo rwd" tabindex="0">
+          <div class="card-visual silvia"></div>
+          <div class="card-content">
+            <p>Nissan</p><h3>Silvia S15</h3>
+            <span>SR20 / drift knife / clean aggression</span>
+          </div>
+        </article>
+        <article class="car-card reveal" data-kind="na rwd" tabindex="0">
+          <div class="card-visual nsx"></div>
+          <div class="card-content">
+            <p>Honda</p><h3>NSX</h3>
+            <span>C30A / aluminum / supercar restraint</span>
+          </div>
+        </article>
+        <article class="car-card reveal" data-kind="na rwd" tabindex="0">
+          <div class="card-visual zed"></div>
+          <div class="card-content">
+            <p>Nissan</p><h3>350Z</h3>
+            <span>VQ / wide stance / attainable icon</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <section id="garage" class="section garage" aria-labelledby="garage-title">
+      <div class="garage-panel reveal">
+        <div>
+          <p class="eyebrow"><span></span> Builder interface</p>
+          <h2 id="garage-title">The garage is a lab. The street is peer review.</h2>
+          <p>Every detail matters: aero balance, tire fitment, cooling, alignment, brake feel, interior rhythm, and the part nobody sees — reliability.</p>
+        </div>
+        <div class="dial-wrap" aria-label="Build intensity selector">
+          <button class="dial" data-dial aria-label="Cycle build modes">
+            <span data-mode>Street</span>
+          </button>
+          <p data-mode-copy>Daily-clean, functional, and ready for late-night ramen runs.</p>
+        </div>
+      </div>
+
+      <div class="build-layers reveal">
+        <div class="layer"><span>01</span><h3>Aero</h3><p>Carbon lips, canards, splitters, and diffusers that look violent but earn their place at speed.</p></div>
+        <div class="layer"><span>02</span><h3>Fitment</h3><p>Wheel width, offset, camber, tire sidewall, and ride height tuned like typography.</p></div>
+        <div class="layer"><span>03</span><h3>Power</h3><p>Boost response beats dyno flexing. The best build is fast twice, not once.</p></div>
+        <div class="layer"><span>04</span><h3>Soul</h3><p>Scars, handprints, late nights, and receipts. Real cars carry evidence.</p></div>
+      </div>
+    </section>
+
+    <section id="culture" class="section culture" aria-labelledby="culture-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> The code</p>
+        <h2 id="culture-title">Not just cars. A language.</h2>
+      </div>
+      <div class="culture-grid">
+        <blockquote class="quote-card reveal">“Clean is cool. Functional is cooler. A car that survived the drive home is undefeated.”</blockquote>
+        <div class="timeline reveal">
+          <div><span>1980s</span><p>Mountain passes, analog dashboards, and lightweight hero cars.</p></div>
+          <div><span>1990s</span><p>Turbo wars, circuit influence, and the golden-era poster wall.</p></div>
+          <div><span>2000s</span><p>Import nights, drift culture, forums, and garage-built identity.</p></div>
+          <div><span>Now</span><p>Carbon, cameras, creator builds, and a global feed that never sleeps.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="events" class="section events" aria-labelledby="events-title">
+      <div class="section-heading reveal">
+        <p class="eyebrow"><span></span> Night schedule</p>
+        <h2 id="events-title">Three stops. One convoy.</h2>
+      </div>
+      <div class="event-stack reveal">
+        <article><span>22:00</span><h3>Underground Meet</h3><p>Parking deck reflections, tripod flashes, and engines cooling under concrete.</p></article>
+        <article><span>00:30</span><h3>Tunnel Pull</h3><p>Responsible closed-course energy, exhaust notes, and motion blur.</p></article>
+        <article><span>02:15</span><h3>Ramen Debrief</h3><p>Build lists, broken clips, future parts, and the same story told five ways.</p></article>
+      </div>
+    </section>
+
+    <section id="manifesto" class="section manifesto reveal" aria-labelledby="manifesto-title">
+      <p class="eyebrow"><span></span> Manifesto</p>
+      <h2 id="manifesto-title">Respect the machine. Respect the road. Build louder than you talk.</h2>
+      <p>Midnight Kei is a design concept for JDM fans who treat cars like rolling autobiography — part engineering, part fashion, part therapy, part rebellion.</p>
+      <a class="button primary" href="#top">Back to the starting line</a>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <span>© 2026 Midnight Kei Concept</span>
+    <span>Designed for JDM culture, night runs, and garage-built legends.</span>
+  </footer>
+
+  <script src="script.js" defer></script>
+</body>
+</html>
